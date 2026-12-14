@@ -60,11 +60,11 @@ See teeb ülejäänud 70 fotot 2–3× kiiremaks.
 
 ---
 
-## 4. Kuldne test – 30 kõige tähtsamat fotot
+## 4. Kuldne test – 32 kõige tähtsamat fotot
 
-Mudeli täpsust mõõdetakse 30 fotol, mida mudel **kunagi treeningus ei näe**. Nende märgistus peab olema täiuslik, sest see on „õige vastus".
+Mudeli täpsust mõõdetakse 32 fotol, mida mudel **kunagi treeningus ei näe**. Nende märgistus peab olema täiuslik, sest see on „õige vastus".
 
-1. Vali 30 fotot, mis on **erinevatest kimpudest** kui ülejäänud 70. Sama kimbu teine foto ei tohi olla testis, kui esimene on treeningus.
+1. Vali 32 fotot, mis on **erinevatest kimpudest** kui ülejäänud 70. Sama kimbu teine foto ei tohi olla testis, kui esimene on treeningus.
 2. Märgista need eriti hoolikalt. Kontrolli teist korda või lase teisel inimesel üle vaadata.
 3. Loe kimbult vardad käsitsi üle ja võrdle kastide arvuga (Roboflow näitab arvu foto juures). Kui ei klapi – vaata foto uuesti üle.
 4. Märgi need fotod: Annotate-vaates vali foto → paremal **Tags** → lisa tag `kuldne-test`. Nii leiad need hiljem üles.

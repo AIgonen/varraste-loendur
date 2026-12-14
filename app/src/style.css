@@ -58,3 +58,7 @@ canvas[hidden] { display: none }
 .small-btn { padding: 10px; font-size: 15px }
 .btn.on { border-color: var(--accent); background: #fbf4dc }
 .link:disabled { opacity: .4; cursor: default }
+.compatibility { display: flex; align-items: flex-start; gap: 8px; font-size: 15px; margin: 12px 0 6px }
+.compatibility input { width: 20px; height: 20px; flex: 0 0 auto; margin: 0; accent-color: var(--ink) }
+.review-guard { border: 0; margin: 0; padding: 0; min-width: 0 }
+.diagnostics textarea { width: 100%; resize: vertical; font: 12px/1.5 monospace; padding: 8px; border: 1px solid var(--line); border-radius: 4px; background: var(--surface); color: var(--ink) }

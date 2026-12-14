@@ -1,7 +1,7 @@
 # Katsete tulemused
 
 Iga treeningu järel kopeeri siia üks rida Drive'i failist `varraste-loendur/runs/katsed.csv`.
-Mõõdetud kuldsel testil (30 fotot, mida mudel treeningus ei näinud).
+Mõõdetud kuldsel testil (32 fotot, mida mudel treeningus ei näinud).
 
 | Kuupäev | Katse | Mudel | Train fotosid | CONF | Keskm. viga | Täpselt õige | ±2 piires | Max viga | Märkused |
 |---|---|---|---|---|---|---|---|---|---|

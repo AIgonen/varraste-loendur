@@ -13,7 +13,7 @@
 
 ## Päris treening
 1. Roboflow'st: Export → Format "YOLOv11" → Download zip → Drive'i `varraste-loendur/dataset.zip`. (Või jaotises 1 `ANDMED_ALLIKAS = "roboflow"` + API key, siis laeb notebook ise.)
-2. Kontrolli, et zipis on `test/` kaust – see on kuldne test (30 fotot, käsitsi kontrollitud märgendid). Roboflow'is jaota Train/Valid/Test nii, et test on need 30.
+2. Kontrolli, et zipis on `test/` kaust – see on kuldne test (32 fotot, käsitsi kontrollitud märgendid). Roboflow'is jaota Train/Valid/Test nii, et test on need 32.
 3. Jaotis 1: `KATSE_NIMI = "yolo11n_v02"` (uus nimi! `v01` läks proovijooksule), `EPOHHE = 100`, `IMGSZ = 1024`. Run all. ~20–40 min.
 4. Tulemus jaotises 5: keskmine viga vardaid, täpselt õigete osakaal, ±2 osakaal, ja `conf` väärtus, mis läheb rakendusse.
 5. ONNX-fail Drive'is `runs/<KATSE_NIMI>.onnx` → äppi **oma nimega** (mitte `model.onnx` üle) ja aktiivseks andmebaasis – vt `docs/jargmised-sammud.md` samm 2.

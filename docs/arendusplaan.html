@@ -92,7 +92,7 @@ th{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.06em;tex
 <h2>Mis seda plaani kujundab</h2>
 <p>Kolm asjaolu määravad kõik: meeskonnal on kokku umbes 24 tööpäeva, kellelgi pole varasemat ML-kogemust, ja soov on võrrelda mitut mudelit. Need kolm on omavahel pinges – mudelite võrdlus on tavaliselt see, kuhu aeg kaob. Seepärast on plaan ehitatud nii, et võrdlus oleks odav ja otsustav, mitte pikk ja lahtine.</p>
 
-<div class="decision"><strong>Kolm reeglit.</strong> Esiteks: treenime ainult Google Colabis valmis notebookidega, oma treeningserverit ei ehita – iga mudelikatse on "vaheta üks rida, vajuta Run, tule 30 minuti pärast tagasi". Teiseks: kõiki mudeleid mõõdetakse ühe ja sama kõrvalepandud 30 fotoga, mille arv on käsitsi kokku loetud – ilma selleta on võrdlus arvamus. Kolmandaks: rakendus ise on minimaalne (üks API, üks lehekülg), sest väärtus on mudelis, mitte kasutajaliideses.</div>
+<div class="decision"><strong>Kolm reeglit.</strong> Esiteks: treenime ainult Google Colabis valmis notebookidega, oma treeningserverit ei ehita – iga mudelikatse on "vaheta üks rida, vajuta Run, tule 30 minuti pärast tagasi". Teiseks: kõiki mudeleid mõõdetakse ühe ja sama kõrvalepandud 32 fotoga, mille arv on käsitsi kokku loetud – ilma selleta on võrdlus arvamus. Kolmandaks: rakendus ise on minimaalne (üks API, üks lehekülg), sest väärtus on mudelis, mitte kasutajaliideses.</div>
 
 
 <h2>Tasuta piirang: mida see muudab</h2>
@@ -114,7 +114,7 @@ th{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.06em;tex
 <p>Iga inimene omab ühte voogu ja kõik voog käivad paralleelselt – ühe päeva nädalas puhul ei saa keegi kedagi oodata. Rollide juures on ka see, mida nad peavad õppima; see on plaani osa, mitte lisa.</p>
 <div class="roles">
   <div class="role a"><h3>Andmed</h3><div class="who">Arendaja A</div>
-    <ul><li>Pildistamise protokoll ja fotode kogumine laost</li><li>Märgistus (Roboflow / CVAT), datasetti versioonid</li><li>Kuldne testikomplekt: 30 fotot, käsitsi loetud arv</li><li>Tulemuste hindamisskript (loendusviga foto kohta)</li></ul>
+    <ul><li>Pildistamise protokoll ja fotode kogumine laost</li><li>Märgistus (Roboflow / CVAT), datasetti versioonid</li><li>Kuldne testikomplekt: 32 fotot, käsitsi loetud arv</li><li>Tulemuste hindamisskript (loendusviga foto kohta)</li></ul>
     <p style="font-size:13px;color:var(--ink-2);margin:10px 0 0">Õpib: märgistustööriist, YOLO datasetiformaat, mis on hea/halb treeningpilt.</p></div>
   <div class="role b"><h3>Mudelid</h3><div class="who">Arendaja B</div>
     <ul><li>Colab-notebookid: YOLO11n ja D-FINE-N treening</li><li>Katsete logi: mudel, seaded, tulemus, aeg</li><li>Eksport ONNX-i, kiiruse kontroll testlehega telefonis</li><li>Ümbertreening piloodi andmetelt</li></ul>
@@ -139,7 +139,7 @@ th{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.06em;tex
 <div class="week"><div class="n">2<small>andmed</small></div><div>
   <h3>Märgistus ja esimene mudel</h3>
   <div class="tasks">
-    <div class="task a"><div class="t">Andmed</div>Märgistab 100 fotot (~3 min/foto). Paneb 30 fotot kõrvale kuldseks testiks ja loeb neil vardad käsitsi üle – need ei lähe kunagi treeningusse.</div>
+    <div class="task a"><div class="t">Andmed</div>Märgistab 100 fotot (~3 min/foto). Paneb 32 fotot kõrvale kuldseks testiks ja loeb neil vardad käsitsi üle – need ei lähe kunagi treeningusse.</div>
     <div class="task b"><div class="t">Mudelid</div>YOLO11n baastreening 70 fotol Colabis. Hindamisskript koos A-ga: iga testfoto kohta ennustatud arv vs tegelik.</div>
     <div class="task c"><div class="t">Rakendus</div>Rakendus jooksutab COCO-mudelit (nagu testleht) ja salvestab foto + tulemuse Supabase'i. Sisselogimine PIN-iga.</div>
   </div>

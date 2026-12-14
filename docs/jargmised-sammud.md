@@ -27,9 +27,9 @@ Täpne juhend on `docs/roboflow-juhend.md`. Lühidalt:
 3. Jagage töö: igaüks võtab ~35 fotot. Roboflow ei anna sama fotot kahele.
 4. Pärast ~30 fotot: **Versions → Generate → Train (Fast)** ja lülita sisse **Label Assist** – ülejäänud lähevad 2–3× kiiremini.
 
-### 1.3 Kuldne test (30 fotot)
+### 1.3 Kuldne test (32 fotot)
 
-1. Vali 30 fotot **teistest kimpudest** kui ülejäänud 70.
+1. Vali 32 fotot **teistest kimpudest** kui ülejäänud 70.
 2. Märgista need eriti hoolikalt, loe kimp käsitsi üle ja võrdle kastide arvuga.
 3. Lisa neile tag `kuldne-test`.
 
